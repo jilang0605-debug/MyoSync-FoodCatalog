@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": 17,
-  "file": "catalogs/myosync_standard_food_v17.csv",
-  "sha256": "2c3126c9b973e57674cdbf3c216b7f138ea6ef157eaa9bccca168e11fe187d03",
-  "food_count": 366,
-  "byte_size": 126357,
+  "version": 18,
+  "file": "catalogs/myosync_standard_food_v18.csv",
+  "sha256": "396cf96eb48637a45e7d248d283b0854a6cacf22084774476f44ccda6a9391b4",
+  "food_count": 367,
+  "byte_size": 126752,
   "published_at": "2026-12-15"
 }
